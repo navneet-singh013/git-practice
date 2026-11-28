@@ -1,1 +1,5 @@
+Hello, Git! I am learning version control.
+This is my second practice change.
+This message was added on the feature branch.
 This line was changed on main.
+This line was changed on feature-conflict.
